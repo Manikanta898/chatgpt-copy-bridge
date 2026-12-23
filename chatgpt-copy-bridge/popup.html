@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChatGPT Copy Bridge</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>ChatGPT Copy Bridge</h1>
+    <p class="hint">Enter the two ChatGPT conversation URLs. Settings are saved on this computer.</p>
+
+    <label for="sourceUrl">Source conversation URL</label>
+    <input id="sourceUrl" type="url" placeholder="https://chatgpt.com/g/.../c/..." autocomplete="off">
+
+    <label for="destinationUrl">Destination conversation URL</label>
+    <input id="destinationUrl" type="url" placeholder="https://chatgpt.com/g/.../c/..." autocomplete="off">
+
+    <div class="buttons">
+      <button id="save" class="primary">Save settings</button>
+      <button id="test" class="secondary">Test tabs</button>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div class="note">
+      <strong>How to use:</strong> Open the source conversation and send <code>copy</code>.
+      When its answer finishes, the extension sends the complete response to the destination conversation.
+    </div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
